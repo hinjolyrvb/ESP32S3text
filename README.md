@@ -1,4 +1,3 @@
-烟花1.0
 #include <Arduino.h>
 #include <Arduino_GFX_Library.h>
 #include <math.h>
